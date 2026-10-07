@@ -1,5 +1,7 @@
-GPUDrive-Interpretation
+What Probing Reveals about Autonomous Driving: Linking Internal Prediction Errors to Ego Planning
 ========
+
+[arXiv:2606.31106](https://arxiv.org/abs/2606.31106)
 
 Deeper analysis of autonomous driving policies in GPUDrive.
 This repository is forked from [gpudrive](https://github.com/Emerge-Lab/gpudrive).
